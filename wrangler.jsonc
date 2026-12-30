@@ -1,9 +1,0 @@
-{
-  // 킥오프 11 — Cloudflare 설정 파일 (이름은 Cloudflare 프로젝트 이름과 같아야 해요)
-  "name": "kickoff11",
-  "main": "worker.js",
-  "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./", "binding": "ASSETS" },
-  "durable_objects": { "bindings": [{ "name": "HUB", "class_name": "Hub" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Hub"] }]
-}
